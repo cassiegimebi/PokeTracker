@@ -7827,7 +7827,7 @@
       {
         "date": "2026-11-30",
         "snkrdunk_jpy": 12000,
-        "snkrdunk_sales_24h": 3,
+        "snkrdunk_sales_24h": 0,
         "snkrdunk_sales_7d": 7,
         "cardrush_jpy": null,
         "ppt_usd": null
@@ -19952,9 +19952,9 @@
       },
       {
         "date": "2026-11-30",
-        "snkrdunk_jpy": 103000,
-        "snkrdunk_sales_24h": 1,
-        "snkrdunk_sales_7d": 6,
+        "snkrdunk_jpy": 99000,
+        "snkrdunk_sales_24h": 2,
+        "snkrdunk_sales_7d": 5,
         "cardrush_jpy": null,
         "ppt_usd": null
       }
@@ -24083,9 +24083,9 @@
       },
       {
         "date": "2026-11-30",
-        "snkrdunk_jpy": 19500,
-        "snkrdunk_sales_24h": 0,
-        "snkrdunk_sales_7d": 7,
+        "snkrdunk_jpy": 18700,
+        "snkrdunk_sales_24h": 4,
+        "snkrdunk_sales_7d": 9,
         "cardrush_jpy": null,
         "ppt_usd": null
       }
@@ -32118,8 +32118,8 @@
       },
       {
         "date": "2026-11-30",
-        "snkrdunk_jpy": 40300,
-        "snkrdunk_sales_24h": 0,
+        "snkrdunk_jpy": 40000,
+        "snkrdunk_sales_24h": 1,
         "snkrdunk_sales_7d": 6,
         "cardrush_jpy": null,
         "ppt_usd": null
@@ -39379,7 +39379,7 @@
         "date": "2026-11-30",
         "snkrdunk_jpy": 745000,
         "snkrdunk_sales_24h": 1,
-        "snkrdunk_sales_7d": 7,
+        "snkrdunk_sales_7d": 5,
         "cardrush_jpy": null,
         "ppt_usd": null
       }
@@ -44900,9 +44900,9 @@
       },
       {
         "date": "2026-11-30",
-        "snkrdunk_jpy": 10400,
+        "snkrdunk_jpy": 10500,
         "snkrdunk_sales_24h": 5,
-        "snkrdunk_sales_7d": 27,
+        "snkrdunk_sales_7d": 32,
         "cardrush_jpy": null,
         "ppt_usd": null
       }
@@ -52911,9 +52911,9 @@
       },
       {
         "date": "2026-11-30",
-        "snkrdunk_jpy": 93500,
-        "snkrdunk_sales_24h": 0,
-        "snkrdunk_sales_7d": 5,
+        "snkrdunk_jpy": 91000,
+        "snkrdunk_sales_24h": 2,
+        "snkrdunk_sales_7d": 4,
         "cardrush_jpy": null,
         "ppt_usd": null
       }
@@ -60378,9 +60378,9 @@
       },
       {
         "date": "2026-11-30",
-        "snkrdunk_jpy": 55000,
-        "snkrdunk_sales_24h": 2,
-        "snkrdunk_sales_7d": 7,
+        "snkrdunk_jpy": 55500,
+        "snkrdunk_sales_24h": 4,
+        "snkrdunk_sales_7d": 6,
         "cardrush_jpy": null,
         "ppt_usd": null
       }
@@ -62304,7 +62304,7 @@
         "snkrdunk_jpy": null,
         "snkrdunk_sales_24h": 0,
         "snkrdunk_sales_7d": 0,
-        "cardrush_jpy": 3980,
+        "cardrush_jpy": 3480,
         "ppt_usd": null
       }
     ]
