@@ -7919,6 +7919,14 @@
         "snkrdunk_sales_7d": 27,
         "cardrush_jpy": null,
         "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
+        "snkrdunk_jpy": 11800,
+        "snkrdunk_sales_24h": 2,
+        "snkrdunk_sales_7d": 17,
+        "cardrush_jpy": null,
+        "ppt_usd": null
       }
     ]
   },
@@ -12824,6 +12832,14 @@
         "snkrdunk_jpy": 40000,
         "snkrdunk_sales_24h": 8,
         "snkrdunk_sales_7d": 13,
+        "cardrush_jpy": null,
+        "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
+        "snkrdunk_jpy": 40000,
+        "snkrdunk_sales_24h": 0,
+        "snkrdunk_sales_7d": 10,
         "cardrush_jpy": null,
         "ppt_usd": null
       }
@@ -20221,6 +20237,14 @@
         "snkrdunk_sales_7d": 7,
         "cardrush_jpy": null,
         "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
+        "snkrdunk_jpy": 106000,
+        "snkrdunk_sales_24h": 10,
+        "snkrdunk_sales_7d": 15,
+        "cardrush_jpy": null,
+        "ppt_usd": null
       }
     ]
   },
@@ -24438,6 +24462,14 @@
         "snkrdunk_jpy": 20000,
         "snkrdunk_sales_24h": 3,
         "snkrdunk_sales_7d": 17,
+        "cardrush_jpy": null,
+        "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
+        "snkrdunk_jpy": 20990,
+        "snkrdunk_sales_24h": 3,
+        "snkrdunk_sales_7d": 13,
         "cardrush_jpy": null,
         "ppt_usd": null
       }
@@ -32563,6 +32595,14 @@
         "snkrdunk_sales_7d": 22,
         "cardrush_jpy": null,
         "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
+        "snkrdunk_jpy": 43000,
+        "snkrdunk_sales_24h": 4,
+        "snkrdunk_sales_7d": 24,
+        "cardrush_jpy": null,
+        "ppt_usd": null
       }
     ]
   },
@@ -39910,6 +39950,14 @@
         "snkrdunk_sales_7d": 4,
         "cardrush_jpy": null,
         "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
+        "snkrdunk_jpy": 690000,
+        "snkrdunk_sales_24h": 1,
+        "snkrdunk_sales_7d": 4,
+        "cardrush_jpy": null,
+        "ppt_usd": null
       }
     ]
   },
@@ -45519,6 +45567,14 @@
         "snkrdunk_jpy": 12800,
         "snkrdunk_sales_24h": 9,
         "snkrdunk_sales_7d": 26,
+        "cardrush_jpy": null,
+        "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
+        "snkrdunk_jpy": 12800,
+        "snkrdunk_sales_24h": 2,
+        "snkrdunk_sales_7d": 21,
         "cardrush_jpy": null,
         "ppt_usd": null
       }
@@ -53620,6 +53676,14 @@
         "snkrdunk_sales_7d": 18,
         "cardrush_jpy": null,
         "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
+        "snkrdunk_jpy": 86500,
+        "snkrdunk_sales_24h": 14,
+        "snkrdunk_sales_7d": 31,
+        "cardrush_jpy": null,
+        "ppt_usd": null
       }
     ]
   },
@@ -61175,6 +61239,14 @@
         "snkrdunk_sales_7d": 13,
         "cardrush_jpy": null,
         "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
+        "snkrdunk_jpy": 57000,
+        "snkrdunk_sales_24h": 19,
+        "snkrdunk_sales_7d": 28,
+        "cardrush_jpy": null,
+        "ppt_usd": null
       }
     ]
   },
@@ -63181,6 +63253,14 @@
       },
       {
         "date": "2026-12-11",
+        "snkrdunk_jpy": null,
+        "snkrdunk_sales_24h": 0,
+        "snkrdunk_sales_7d": 0,
+        "cardrush_jpy": 2780,
+        "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
         "snkrdunk_jpy": null,
         "snkrdunk_sales_24h": 0,
         "snkrdunk_sales_7d": 0,
@@ -65197,6 +65277,14 @@
         "snkrdunk_sales_7d": 0,
         "cardrush_jpy": 19800,
         "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
+        "snkrdunk_jpy": null,
+        "snkrdunk_sales_24h": 0,
+        "snkrdunk_sales_7d": 0,
+        "cardrush_jpy": 19800,
+        "ppt_usd": null
       }
     ]
   },
@@ -67203,6 +67291,14 @@
       },
       {
         "date": "2026-12-11",
+        "snkrdunk_jpy": null,
+        "snkrdunk_sales_24h": 0,
+        "snkrdunk_sales_7d": 0,
+        "cardrush_jpy": 74800,
+        "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
         "snkrdunk_jpy": null,
         "snkrdunk_sales_24h": 0,
         "snkrdunk_sales_7d": 0,
@@ -69219,6 +69315,14 @@
         "snkrdunk_sales_7d": 0,
         "cardrush_jpy": 32800,
         "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
+        "snkrdunk_jpy": null,
+        "snkrdunk_sales_24h": 0,
+        "snkrdunk_sales_7d": 0,
+        "cardrush_jpy": 32800,
+        "ppt_usd": null
       }
     ]
   },
@@ -71225,6 +71329,14 @@
       },
       {
         "date": "2026-12-11",
+        "snkrdunk_jpy": null,
+        "snkrdunk_sales_24h": 0,
+        "snkrdunk_sales_7d": 0,
+        "cardrush_jpy": null,
+        "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
         "snkrdunk_jpy": null,
         "snkrdunk_sales_24h": 0,
         "snkrdunk_sales_7d": 0,
@@ -73241,6 +73353,14 @@
         "snkrdunk_sales_7d": 0,
         "cardrush_jpy": 10800,
         "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
+        "snkrdunk_jpy": null,
+        "snkrdunk_sales_24h": 0,
+        "snkrdunk_sales_7d": 0,
+        "cardrush_jpy": 10800,
+        "ppt_usd": null
       }
     ]
   },
@@ -75247,6 +75367,14 @@
       },
       {
         "date": "2026-12-11",
+        "snkrdunk_jpy": null,
+        "snkrdunk_sales_24h": 0,
+        "snkrdunk_sales_7d": 0,
+        "cardrush_jpy": 3980,
+        "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
         "snkrdunk_jpy": null,
         "snkrdunk_sales_24h": 0,
         "snkrdunk_sales_7d": 0,
@@ -77263,6 +77391,14 @@
         "snkrdunk_sales_7d": 0,
         "cardrush_jpy": 52800,
         "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
+        "snkrdunk_jpy": null,
+        "snkrdunk_sales_24h": 0,
+        "snkrdunk_sales_7d": 0,
+        "cardrush_jpy": 52800,
+        "ppt_usd": null
       }
     ]
   },
@@ -79269,6 +79405,14 @@
       },
       {
         "date": "2026-12-11",
+        "snkrdunk_jpy": null,
+        "snkrdunk_sales_24h": 0,
+        "snkrdunk_sales_7d": 0,
+        "cardrush_jpy": 34800,
+        "ppt_usd": null
+      },
+      {
+        "date": "2026-12-12",
         "snkrdunk_jpy": null,
         "snkrdunk_sales_24h": 0,
         "snkrdunk_sales_7d": 0,
